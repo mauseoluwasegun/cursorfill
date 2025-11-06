@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Cursor Trail Bypass Auto",
+  "version": "1.0.0",
+  "description": "Automatically fill Stripe checkout with generated cards - by Famous Sumit",
+  "permissions": [
+    "tabs",
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://checkout.stripe.com/*",
+    "https://akr-gen.bigfk.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://checkout.stripe.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
+

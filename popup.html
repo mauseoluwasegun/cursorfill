@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursor Trail Bypass Auto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>🚀 Cursor Trail Bypass Auto</h2>
+    </div>
+    
+    <div class="content">
+      <div class="input-group">
+        <label for="bin">Enter BIN:</label>
+        <input type="text" id="bin" placeholder="625967xxxxxxxxxx" maxlength="16">
+      </div>
+      
+      <div class="status" id="status">
+        <p>Enter BIN and visit Stripe checkout page</p>
+      </div>
+      
+      <button id="generateBtn" class="btn btn-primary">
+        Generate & Auto Fill
+      </button>
+      
+      <button id="clearBtn" class="btn btn-secondary">
+        Clear Saved BIN
+      </button>
+      
+      <div class="info">
+        <h4>📝 How to Use:</h4>
+        <ol>
+          <li>Open any Stripe checkout page</li>
+          <li>Click extension icon</li>
+          <li>BIN is pre-filled (625967xxxxxxxxxx)</li>
+          <li>Click "Generate & Auto Fill"</li>
+          <li>Wait - cards will auto-fill instantly!</li>
+        </ol>
+      </div>
+      
+      <div class="saved-bin" id="savedBin" style="display: none;">
+        <p><strong>Saved BIN:</strong> <span id="savedBinValue"></span></p>
+      </div>
+    </div>
+    
+    <div class="footer">
+      <p class="developer-credit">Developed by Famous Sumit</p>
+      <a href="https://t.me/ismartsumit" target="_blank" class="telegram-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161l-1.84 8.673c-.138.633-.5.784-1.013.488l-2.804-2.066-1.351 1.3c-.15.15-.275.275-.563.275l.2-2.85 5.175-4.675c.225-.2-.05-.313-.35-.113l-6.388 4.025-2.75-.863c-.6-.187-.612-.6.125-.887l10.738-4.138c.5-.187.937.113.775.888z"/>
+        </svg>
+        @ismartsumit
+      </a>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
+
